@@ -1,0 +1,30 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IDE
+.idea/
+*.iml
+.DS_Store
+
+# Generated packages
+*.apk
+*.aab
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+
+# Secrets and local configuration
+.env
+.env.*
+secrets.properties
+keystore.properties
+*.jks
+*.keystore

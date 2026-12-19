@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator
+        android:propertyName="textColor"
+        android:valueFrom="#4ECDC4"
+        android:valueTo="#FFE66D"
+        android:duration="1500"
+        android:repeatCount="infinite"
+        android:repeatMode="reverse" />
+</set>

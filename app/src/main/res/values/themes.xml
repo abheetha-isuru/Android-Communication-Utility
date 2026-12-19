@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MobileAppDevelopment" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Force hint text color globally -->
+        <item name="android:textColorHint">#94A3B8</item>
+        <item name="colorControlNormal">#94A3B8</item>
+        <item name="colorControlActivated">#3B82F6</item>
+        <item name="colorControlHighlight">#3B82F6</item>
+    </style>
+
+    <style name="Theme.MobileAppDevelopment" parent="Base.Theme.MobileAppDevelopment" />
+
+    <!-- Custom TextInputLayout Style -->
+    <style name="CustomTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">#1E293B</item>
+        <item name="boxStrokeColor">#3B82F6</item>
+        <item name="hintTextColor">#94A3B8</item>
+        <item name="android:textColorHint">#94A3B8</item>
+        <item name="placeholderTextColor">#94A3B8</item>
+        <item name="errorTextColor">#EF4444</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+    </style>
+
+    <!-- Custom TextInputEditText Style -->
+    <style name="CustomTextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textColorHint">#94A3B8</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+</resources>

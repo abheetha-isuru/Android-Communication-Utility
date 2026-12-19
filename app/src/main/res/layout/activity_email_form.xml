@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0F172A"
+    android:fitsSystemWindows="true">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1E293B"
+        android:fitsSystemWindows="true"
+        app:titleTextColor="#FFFFFF"
+        app:title="New Email"
+        app:navigationIcon="?attr/homeAsUpIndicator">
+
+        <TextView
+            android:id="@+id/btnSend"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_gravity="end"
+            android:text="Send"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:backgroundTint="#3B82F6"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="18dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/send_email_button_bg" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Sending Status -->
+    <LinearLayout
+        android:id="@+id/llSendingStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="#1E293B"
+        android:visibility="gone">
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="12dp"
+            android:indeterminateTint="#3B82F6" />
+
+        <TextView
+            android:id="@+id/tvSendingStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sending email..."
+            android:textColor="#94A3B8"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- Main Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="#0F172A"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- To Field -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#1E293B"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="To"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#64748B"
+                            android:layout_marginEnd="12dp"
+                            android:minWidth="40dp" />
+
+                        <EditText
+                            android:id="@+id/etTo"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="recipient@example.com"
+                            android:inputType="textEmailAddress"
+                            android:background="@null"
+                            android:textSize="16sp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#64748B"
+                            android:paddingVertical="8dp" />
+
+                    </LinearLayout>
+
+                    <!-- CC Field -->
+                    <LinearLayout
+                        android:id="@+id/llCc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:visibility="gone"
+                        android:layout_marginTop="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Cc"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#64748B"
+                            android:layout_marginEnd="12dp"
+                            android:minWidth="40dp" />
+
+                        <EditText
+                            android:id="@+id/etCc"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="cc@example.com"
+                            android:inputType="textEmailAddress"
+                            android:background="@null"
+                            android:textSize="16sp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#64748B"
+                            android:paddingVertical="8dp" />
+
+                    </LinearLayout>
+
+                    <!-- BCC Field -->
+                    <LinearLayout
+                        android:id="@+id/llBcc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:visibility="gone"
+                        android:layout_marginTop="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Bcc"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#64748B"
+                            android:layout_marginEnd="12dp"
+                            android:minWidth="40dp" />
+
+                        <EditText
+                            android:id="@+id/etBcc"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="bcc@example.com"
+                            android:inputType="textEmailAddress"
+                            android:background="@null"
+                            android:textSize="16sp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#64748B"
+                            android:paddingVertical="8dp" />
+
+                    </LinearLayout>
+
+                    <!-- Cc/Bcc Links -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="12dp">
+
+                        <TextView
+                            android:id="@+id/btnAddCc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Add Cc"
+                            android:textSize="13sp"
+                            android:textColor="#3B82F6"
+                            android:paddingVertical="6dp"
+                            android:paddingHorizontal="8dp"
+                            android:background="?attr/selectableItemBackgroundBorderless" />
+
+                        <TextView
+                            android:id="@+id/btnAddBcc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Add Bcc"
+                            android:textSize="13sp"
+                            android:textColor="#3B82F6"
+                            android:paddingVertical="6dp"
+                            android:paddingHorizontal="8dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:layout_marginStart="8dp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Subject Field -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#1E293B"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Subject"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#64748B"
+                            android:layout_marginEnd="12dp"
+                            android:minWidth="40dp" />
+
+                        <EditText
+                            android:id="@+id/etSubject"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="Enter subject"
+                            android:inputType="text"
+                            android:background="@null"
+                            android:textSize="16sp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#64748B"
+                            android:paddingVertical="8dp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Message Field -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#1E293B"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Message"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="#64748B"
+                        android:layout_marginBottom="8dp" />
+
+                    <EditText
+                        android:id="@+id/etMessage"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:gravity="top"
+                        android:hint="Compose email..."
+                        android:background="@null"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#64748B"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:paddingVertical="8dp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Attachments -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#1E293B"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:id="@+id/btnAddAttachment"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Add Attachment"
+                            android:textSize="13sp"
+                            android:textColor="#3B82F6"
+                            android:paddingVertical="8dp"
+                            android:background="?attr/selectableItemBackgroundBorderless" />
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:src="@drawable/ic_attach"
+                            android:contentDescription="Attach"
+                            app:tint="#3B82F6"
+                            android:layout_marginStart="8dp" />
+
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rvAttachments"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:nestedScrollingEnabled="false" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Draft Info -->
+            <TextView
+                android:id="@+id/tvDraftInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Draft saved"
+                android:textSize="12sp"
+                android:textColor="#64748B"
+                android:gravity="center"
+                android:padding="12dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

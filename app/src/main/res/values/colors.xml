@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#00000000</color>
+
+    <!-- Call Status Colors -->
+    <color name="blue_500">#3B82F6</color>
+    <color name="green_500">#22C55E</color>
+    <color name="red_500">#EF4444</color>
+</resources>
