@@ -2,7 +2,7 @@
 
 A native Android application developed in Java as an academic mobile application development project. The application brings together account management, communication tools, media utilities, mapping, and support features in one Android application.
 
-**Project status:** Academic / learning project. Some features depend on device hardware, runtime permissions, network access, or external service configuration. This repository is not presented as a production-ready application.
+> **Project Status:** Academic / Learning Project. Some features depend on device hardware, runtime permissions, network access, or external service configuration. This repository is not presented as a production-ready application.
 
 ---
 
@@ -11,7 +11,7 @@ A native Android application developed in Java as an academic mobile application
 1. [Overview](#overview)
 2. [Features](#features)
 3. [System Diagrams and Documentation](#system-diagrams-and-documentation)
-4. [Application Screenshots](#application-screenshots)
+4. [Visual Project Gallery](#visual-project-gallery)
 5. [Technology Stack](#technology-stack)
 6. [Requirements](#requirements)
 7. [Getting Started](#getting-started)
@@ -39,7 +39,7 @@ The application is built using the Android SDK and Java. It demonstrates several
 - Integration with Android device capabilities.
 - External service integration.
 
-The application ID is:
+**Application ID:**
 
 `com.example.mobileappdevelopment`
 
@@ -100,13 +100,13 @@ The application includes the following functional modules.
 
 ## System Diagrams and Documentation
 
-The project includes system diagrams and flowcharts to illustrate the application's architecture, database structure, and major functional workflows.
+The project includes system diagrams and flowcharts illustrating the application's architecture, database structure, data flow, and major functional workflows.
 
 All diagrams are available in:
 
 `docs/diagrams/`
 
-### Available Diagrams
+### Available System Diagrams
 
 | No. | Diagram |
 |---|---|
@@ -123,87 +123,266 @@ All diagrams are available in:
 
 The original editable draw.io diagram is also included in the diagrams directory.
 
-**Browse all diagrams:** [docs/diagrams](docs/diagrams/)
+**Browse:** [All System Diagrams](docs/diagrams/)
 
 ---
 
-## Application Screenshots
+## Visual Project Gallery
 
-The repository includes screenshots documenting the application's user interface, database tables, input validation, and functional modules.
+This section showcases the database design, system architecture, application interface, and major functionalities implemented in the project.
 
-All screenshots are available in:
+### 1. Database and System Architecture
 
-`docs/screenshots/`
+**Database Schema Diagram**
 
-### 1. Database and Data Management
+![Database Diagram](docs/diagrams/01.%20DATABASE%20Diagram.png)
 
-| No. | Screenshot |
-|---|---|
-| 01 | User Table |
-| 02 | SMS Table |
-| 03 | Call Logs Table |
-| 04 | Activity Logs Table |
-| 05 | Chat Message Table |
-| 06 | Live Chat Table |
-| 07 | User Session Table |
-| 08 | Database Browser |
+**System Architecture Diagram**
 
-### 2. Input Validation and Registration
+![System Architecture](docs/diagrams/02.%20SYSTEM%20ARCHITECTURE.png)
 
-| No. | Screenshot |
-|---|---|
-| 09 | Input Validation |
-| 10 | Full Name Validation |
-| 11 | Number Validation |
-| 12 | Profile Picture Validation |
-| 13 | Password Validation |
-| 14 | Password Confirmation |
-| 15 | Password Match |
-| 16 | Successful Registration |
+**Data Flow Diagram**
 
-### 3. Login and SMS Verification
+![Data Flow Diagram](docs/diagrams/10.%20DATA%20FLOW%20DIAGRAM.png)
 
-| No. | Screenshot |
-|---|---|
-| 17 | Login with Empty Fields |
-| 19 | Unregistered Login |
-| 20 | Invalid Password |
-| 21 | SMS Verification |
-| 22 | Invalid SMS Code |
-| 23 | New Verification Code |
+### 2. Functional System Flowcharts
 
-### 4. Main Interface and Navigation
+**User Registration Workflow**
 
-| No. | Screenshot |
-|---|---|
-| 24 | Home Screen |
-| 25 | Navigation Bar |
-| 38 | Drawer Menu Icons |
+![Signup Flowchart](docs/diagrams/03.%20SIGNUP%20MODULE%20FLOWCHART%20.png)
 
-### 5. Phone and Call Management
+**User Login Workflow**
 
-| No. | Screenshot |
-|---|---|
-| 26 | Call Interface |
-| 27 | Incoming Call |
-| 28 | Call Answered |
-| 29 | Making a Call |
-| 30 | Making a Call Interface |
-| 31 | Call History |
-| 32 | Received Call History |
-| 33 | Outgoing Call History |
-| 34 | Missed Call History |
+![Login Flowchart](docs/diagrams/04.%20User%20Login%20Module.png)
 
-### 6. Chat and AI Communication
+**Camera Functionality**
 
-| No. | Screenshot |
-|---|---|
-| 35 | Support Chat |
-| 36 | Support Chat Interface |
-| 37 | AI Chat |
-| 38 | AI Chat Interface |
+![Camera Functionality](docs/diagrams/05.%20Camera%20Functionality.png)
 
-**Browse all application screenshots:** [docs/screenshots](docs/screenshots/)
+**SMS Verification Workflow**
+
+![SMS Verification](docs/diagrams/06.%20SMS%20VERIFICATION%20FLOWCHART.png)
+
+**Phone Call Module**
+
+![Phone Call Module](docs/diagrams/07.%20PHONE%20CALL%20MODULE%20FLOWCHART.png)
+
+**Live Chat System**
+
+![Live Chat System](docs/diagrams/08.%20LIVE%20CHAT%20SYSTEM%20FLOWCHART.png)
+
+**AI Chat Module**
+
+![AI Chat Module](docs/diagrams/09.%20AI%20CHAT%20MODULE%20FLOWCHART.png)
+
+---
+
+### 3. Database and Data Management Screenshots
+
+The following screenshots demonstrate the database tables and local data management.
+
+<details>
+<summary><strong>View Database Screenshots</strong></summary>
+
+**01. User Table**
+
+![User Table](docs/screenshots/01.%20User%20Table.png)
+
+**02. SMS Table**
+
+![SMS Table](docs/screenshots/02.%20SMS%20table.png)
+
+**03. Call Logs Table**
+
+![Call Logs Table](docs/screenshots/03.%20call%20logs%20table.png)
+
+**04. Activity Logs Table**
+
+![Activity Logs Table](docs/screenshots/04.%20activity%20logs%20table.png)
+
+**05. Chat Message Table**
+
+![Chat Message Table](docs/screenshots/05.%20chatmesage%20table.png)
+
+**06. Live Chat Table**
+
+![Live Chat Table](docs/screenshots/06.%20live%20chat%20tabl.png)
+
+**07. User Session Table**
+
+![User Session Table](docs/screenshots/07.%20user%20session%20table.png)
+
+**08. Database Browser**
+
+![Database Browser](docs/screenshots/08.%20DB.png)
+
+</details>
+
+### 4. Registration and Input Validation
+
+These screenshots demonstrate the registration process and validation mechanisms.
+
+<details>
+<summary><strong>View Registration and Validation Screenshots</strong></summary>
+
+**09. Input Validation**
+
+![Input Validation](docs/screenshots/09.%20input%20validation.png)
+
+**10. Full Name Validation**
+
+![Full Name Validation](docs/screenshots/10.%20full%20namr%20validation.png)
+
+**11. Number Validation**
+
+![Number Validation](docs/screenshots/11.%20number%20validation.png)
+
+**12. Profile Picture Validation**
+
+![Profile Picture Validation](docs/screenshots/12.%20profile%20picture%20validation.png)
+
+**13. Password Validation**
+
+![Password Validation](docs/screenshots/13.%20password.png)
+
+**14. Password Confirmation**
+
+![Password Confirmation](docs/screenshots/14.%20password%202.png)
+
+**14. Password Matching**
+
+![Password Matching](docs/screenshots/14.%20password%20match.png)
+
+**15. Successful Registration**
+
+![Successful Registration](docs/screenshots/15.%20success%20creat.png)
+
+</details>
+
+### 5. Login and SMS Verification
+
+<details>
+<summary><strong>View Login and Verification Screenshots</strong></summary>
+
+**16. Login Empty Field Validation**
+
+![Login Empty Validation](docs/screenshots/16.%20login%20empty%20validation.png)
+
+**17. Unregistered Login**
+
+![Unregistered Login](docs/screenshots/17.%20unregistered%20login.png)
+
+**19. Invalid Password**
+
+![Invalid Password](docs/screenshots/19.%20invalid%20password.png)
+
+**20. SMS Verification**
+
+![SMS Verification](docs/screenshots/20.%20verification%20sms.png)
+
+**21. Invalid SMS Code**
+
+![Invalid SMS Code](docs/screenshots/21.%20invalid%20sms%20code.png)
+
+**22. New Verification Code**
+
+![New Verification Code](docs/screenshots/22.%20new%20code.png)
+
+</details>
+
+### 6. Main Application Interface and Navigation
+
+<details>
+<summary><strong>View Main Interface Screenshots</strong></summary>
+
+**23. Home Screen**
+
+![Home Screen](docs/screenshots/23.%20Home%20screen.png)
+
+**24. Navigation Bar**
+
+![Navigation Bar](docs/screenshots/24.%20nav%20bar.png)
+
+**38. Drawer Menu Icons**
+
+![Drawer Menu Icons](docs/screenshots/38.%20Drawer%20menu%20icons.png)
+
+</details>
+
+### 7. Phone and Call Management
+
+The following screenshots demonstrate the phone interface, incoming and outgoing calls, and call history.
+
+<details>
+<summary><strong>View Phone and Call Management Screenshots</strong></summary>
+
+**25. Call Interface**
+
+![Call Interface](docs/screenshots/25.%20call%20interface.png)
+
+**26. Incoming Call**
+
+![Incoming Call](docs/screenshots/26.%20Incoming%20Call.png)
+
+**27. Call Answered**
+
+![Call Answered](docs/screenshots/27.%20Call%20Answered.png)
+
+**28. Call Making Interface**
+
+![Call Making Interface](docs/screenshots/28.%20Call_Making_a_Call.png)
+
+**29. Making a Call**
+
+![Making a Call](docs/screenshots/29.%20Making%20a%20call.png)
+
+**30. Call History**
+
+![Call History](docs/screenshots/30.%20call%20history.png)
+
+**31. Received Call History**
+
+![Received Call History](docs/screenshots/31.%20call%20received%20history.png)
+
+**32. Outgoing Call History**
+
+![Outgoing Call History](docs/screenshots/32.%20call%20outgoing%20history.png)
+
+**33. Missed Call History**
+
+![Missed Call History](docs/screenshots/33.%20call%20missed%20history.png)
+
+</details>
+
+### 8. Support Chat and AI Communication
+
+<details>
+<summary><strong>View Chat and AI Screenshots</strong></summary>
+
+**34. Support Chat**
+
+![Support Chat](docs/screenshots/34.%20support%20chat.png)
+
+**35. Support Chat Interface**
+
+![Support Chat Interface](docs/screenshots/35.%20support%20chat.png)
+
+**36. AI Chat**
+
+![AI Chat](docs/screenshots/36.%20AI%20Chat.png)
+
+**37. AI Chat Interface**
+
+![AI Chat Interface](docs/screenshots/37.%20AI%20Chat%202.png)
+
+</details>
+
+---
+
+**Complete Documentation:**
+
+- [Browse all system diagrams](docs/diagrams/)
+- [Browse all application screenshots](docs/screenshots/)
 
 ---
 
@@ -239,7 +418,7 @@ To open and build the project, you will need:
 - JDK 17.
 - An internet connection for the initial Gradle synchronization.
 - An Android emulator or physical Android device.
-- Git (for cloning the repository).
+- Git for cloning the repository.
 
 Some features require a physical device with suitable hardware or services, such as a camera, microphone, telephony, Bluetooth, or SMS capability.
 
@@ -452,44 +631,7 @@ Android-Communication-Utility/
 │   │   └── Untitled Diagram.drawio
 │   │
 │   └── screenshots/
-│       ├── 01. User Table.png
-│       ├── 02. SMS table.png
-│       ├── 03. call logs table.png
-│       ├── 04. activity logs table.png
-│       ├── 05. chatmesage table.png
-│       ├── 06. live chat tabl.png
-│       ├── 07. user session table.png
-│       ├── 08. DB.png
-│       ├── 09. input validation.png
-│       ├── 10. full namr validation.png
-│       ├── 11. number validation.png
-│       ├── 12. profile picture validation.png
-│       ├── 13. password.png
-│       ├── 14. password 2.png
-│       ├── 14. password match.png
-│       ├── 15. success creat.png
-│       ├── 16. login empty validation.png
-│       ├── 17. unregistered login.png
-│       ├── 19. invalid password.png
-│       ├── 20. verification sms.png
-│       ├── 21. invalid sms code.png
-│       ├── 22. new code.png
-│       ├── 23. Home screen.png
-│       ├── 24. nav bar.png
-│       ├── 25. call interface.png
-│       ├── 26. Incoming Call.png
-│       ├── 27. Call Answered.png
-│       ├── 28. Call_Making_a_Call.png
-│       ├── 29. Making a call.png
-│       ├── 30. call history.png
-│       ├── 31. call received history.png
-│       ├── 32. call outgoing history.png
-│       ├── 33. call missed history.png
-│       ├── 34. support chat.png
-│       ├── 35. support chat.png
-│       ├── 36. AI Chat.png
-│       ├── 37. AI Chat 2.png
-│       └── 38. Drawer menu icons.png
+│       └── Application and database screenshots (38 files)
 │
 ├── gradle/
 ├── .gitattributes
@@ -501,8 +643,6 @@ Android-Communication-Utility/
 ├── gradlew.bat
 └── settings.gradle
 ```
-
-**Note:** The directory structure above is a documentation overview. Actual source files and filenames should be checked against the repository.
 
 ---
 
