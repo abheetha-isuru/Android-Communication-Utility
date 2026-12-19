@@ -2,7 +2,7 @@
 
 A native Android application developed in Java as an academic mobile application development project. The application combines account management, communication tools, media utilities, and device-related features in one Android application.
 
-> **Project status:** Academic / learning project. Some features depend on device hardware, runtime permissions, network connectivity, or external service configuration. This project is not presented as a production-ready application.
+> **Project Status:** Academic / Learning Project. Some features depend on device hardware, runtime permissions, network connectivity, or external service configuration. This project is not presented as a production-ready application.
 
 ## Table of Contents
 
@@ -76,16 +76,19 @@ The application is built using the Android SDK and Java. It demonstrates several
 
 ## Screenshots and Diagrams
 
-The repository includes visual documentation of the application's interface and system design.
+This repository includes visual documentation of the application's user interface, database design, system architecture, and application workflows.
 
-The documentation folder contains project diagrams and application screenshots.
+### Application Screenshots
 
-**Explore the documentation:**
+The application screenshots demonstrate the user interface, navigation, and implemented functionality of the Android application.
 
-- [Project Documentation](docs/)
-- [System Diagrams](docs/diagrams/)
+Browse the [Application Screenshots](docs/screenshots/) folder.
 
-The diagrams document the database structure, system architecture, application workflows, and functional modules.
+### System Diagrams
+
+The project includes diagrams illustrating the database schema, system architecture, application workflows, and functional modules.
+
+Browse the [System Diagrams](docs/diagrams/) folder.
 
 ## Technology Stack
 
@@ -185,7 +188,7 @@ Android may request permissions at runtime. Grant only the permissions needed fo
 
 Some operations may be restricted by Android versions, device manufacturers, SIM/carrier support, emulator limitations, or system policies.
 
-**Safety and privacy considerations:**
+### Safety and Privacy Considerations
 
 - Test calling and SMS features only with your own device/account and with the consent of anyone involved.
 - Avoid using real personal information in screenshots or sample records.
@@ -276,8 +279,11 @@ Android-Communication-Utility/
 │   └── user_database.sql
 │
 ├── docs/
-│   └── diagrams/
-│       └── Project diagrams and visual documentation
+│   ├── diagrams/
+│   │   └── System and database diagrams
+│   │
+│   └── screenshots/
+│       └── Application interface screenshots
 │
 ├── gradle/
 ├── .gitignore
@@ -285,8 +291,7 @@ Android-Communication-Utility/
 ├── gradle.properties
 ├── gradlew
 ├── gradlew.bat
-├── settings.gradle
-└── README.md
+└── settings.gradle
 ```
 
 ## Data and Privacy
