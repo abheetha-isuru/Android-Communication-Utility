@@ -52,6 +52,36 @@ The source project includes screens and implementation for the following areas:
 ### Maps
 - Map screen using OpenStreetMap through OSMDroid
 
+### Database
+
+The project uses SQLite for local data storage, with Room serving as the database persistence layer within the Android application.
+
+The repository includes a `Database/user_database.sql` file containing an SQL database export.
+
+**Database file information:**
+- **File:** `user_database.sql`
+- **Database type:** SQLite
+- **Format:** SQL dump
+- **Contents:** Table definitions and sample records, including user information, SMS verification, call logs, user sessions, chat messages, and activity logs.
+
+**How to inspect the database:**
+
+1. Install DB Browser for SQLite.
+2. Open DB Browser.
+3. Create a new SQLite database or open an existing database.
+4. Select the Execute SQL tab.
+5. Load the `user_database.sql` file.
+6. Execute the SQL statements.
+7. Browse the resulting tables using the Browse Data tab.
+
+Alternatively, the SQL file can be executed using the SQLite command-line utility:
+
+```bash
+sqlite3 user_database.db < Database/user_database.sql
+```
+
+**Note:** The SQL file is provided for database inspection and reference. It should not be confused with the application's runtime database, which is managed through Room.
+
 The presence of a feature in the source code does not guarantee that it will work on every emulator or device. See [Permissions and device requirements](#permissions-and-device-requirements).
 
 ## Technology stack
