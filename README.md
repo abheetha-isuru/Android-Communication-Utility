@@ -1,47 +1,74 @@
-# Mobile Communication & Utility App
+# Android Communication Utility
 
-A native Android application developed in Java as an academic mobile application development project. The application brings together account management, communication tools, media utilities, mapping, and support features in one Android application.
+A Java-based native Android application developed as an academic mobile application development project. It brings together account management, communication tools, media utilities, mapping, and support features in one Android application.
 
-> **Project Status:** Academic / Learning Project. Some features depend on device hardware, runtime permissions, network access, or external service configuration. This repository is not presented as a production-ready application.
+**Project Type:** Academic Project / Educational Learning Resource
+
+This repository is publicly shared to help students, beginner Android developers, and software development enthusiasts explore practical Android application development using Java.
 
 ---
 
-## Contents
+## Table of Contents
 
-1. [Overview](#overview)
-2. [Features](#features)
-3. [System Diagrams and Documentation](#system-diagrams-and-documentation)
-4. [Visual Project Gallery](#visual-project-gallery)
-5. [Technology Stack](#technology-stack)
-6. [Requirements](#requirements)
-7. [Getting Started](#getting-started)
-8. [Permissions and Device Requirements](#permissions-and-device-requirements)
-9. [Database](#database)
-10. [External Services and Credentials](#external-services-and-credentials)
-11. [Project Structure](#project-structure)
-12. [Data and Privacy](#data-and-privacy)
-13. [Known Limitations](#known-limitations)
-14. [Author](#author)
-15. [License](#license)
+- [Overview](#overview)
+- [Project Objectives](#project-objectives)
+- [Features](#features)
+- [System Diagrams and Documentation](#system-diagrams-and-documentation)
+- [Visual Project Gallery](#visual-project-gallery)
+- [Technology Stack](#technology-stack)
+- [Requirements](#requirements)
+- [Getting Started](#getting-started)
+- [Permissions and Device Requirements](#permissions-and-device-requirements)
+- [Database](#database)
+- [External Services and Credentials](#external-services-and-credentials)
+- [Project Structure](#project-structure)
+- [Data and Privacy](#data-and-privacy)
+- [Known Limitations](#known-limitations)
+- [Educational Use and Contributions](#educational-use-and-contributions)
+- [Author](#author)
+- [License](#license)
 
 ---
 
 ## Overview
 
-The application is built using the Android SDK and Java. It demonstrates several common Android development concepts, including:
+Android Communication Utility is a native Android application developed using Java as part of an academic mobile application development project.
 
-- Android activities and application navigation.
+The application combines account management, communication tools, media utilities, mapping, and support features into a single Android application.
+
+This repository is publicly shared as an **educational resource for students, beginner Android developers, and anyone interested in learning Android application development**.
+
+The project demonstrates practical implementations of various Android development concepts, including:
+
+- Android activities, layouts, and application navigation.
 - User registration, authentication, and profile management.
-- Local data persistence using Room and SQLite.
-- Runtime permission handling.
-- Communication and messaging functionality.
-- Camera and media access.
-- Integration with Android device capabilities.
-- External service integration.
+- Local database management using Room and SQLite.
+- Runtime permissions and Android device capabilities.
+- Camera, media, and audio functionality.
+- Phone calls and SMS-related workflows.
+- Live chat and AI chat interfaces.
+- Integration with external services and libraries.
+- Application architecture and database design.
+
+Students can explore the source code, examine the system diagrams, understand the implementation of different Android components, and use the project as a reference for their own learning and development.
 
 **Application ID:**
 
 `com.example.mobileappdevelopment`
+
+---
+
+## Project Objectives
+
+The main objectives of this project are:
+
+1. Develop a multifunctional Android application using Java.
+2. Demonstrate practical Android application development concepts.
+3. Implement user authentication and local data management.
+4. Integrate communication and device-related functionalities.
+5. Explore Android runtime permissions and hardware capabilities.
+6. Apply database design and application architecture principles.
+7. Provide an educational reference for students learning Android development.
 
 ---
 
@@ -104,7 +131,7 @@ The project includes system diagrams and flowcharts illustrating the application
 
 All diagrams are available in:
 
-`docs/diagrams/`
+[`docs/diagrams/`](docs/diagrams/)
 
 ### Available System Diagrams
 
@@ -133,256 +160,68 @@ This section showcases the database design, system architecture, application int
 
 ### 1. Database and System Architecture
 
-**Database Schema Diagram**
+The project documentation includes:
 
-![Database Diagram](docs/diagrams/01.%20DATABASE%20Diagram.png)
+- Database Schema Diagram.
+- System Architecture Diagram.
+- Data Flow Diagram.
 
-**System Architecture Diagram**
-
-![System Architecture](docs/diagrams/02.%20SYSTEM%20ARCHITECTURE.png)
-
-**Data Flow Diagram**
-
-![Data Flow Diagram](docs/diagrams/10.%20DATA%20FLOW%20DIAGRAM.png)
+[Browse Database and Architecture Diagrams](docs/diagrams/)
 
 ### 2. Functional System Flowcharts
 
-**User Registration Workflow**
+The following flowcharts document the application's main functional workflows:
 
-![Signup Flowchart](docs/diagrams/03.%20SIGNUP%20MODULE%20FLOWCHART%20.png)
+- User Registration Workflow.
+- User Login Workflow.
+- Camera Functionality.
+- SMS Verification Workflow.
+- Phone Call Module.
+- Live Chat System.
+- AI Chat Module.
 
-**User Login Workflow**
-
-![Login Flowchart](docs/diagrams/04.%20User%20Login%20Module.png)
-
-**Camera Functionality**
-
-![Camera Functionality](docs/diagrams/05.%20Camera%20Functionality.png)
-
-**SMS Verification Workflow**
-
-![SMS Verification](docs/diagrams/06.%20SMS%20VERIFICATION%20FLOWCHART.png)
-
-**Phone Call Module**
-
-![Phone Call Module](docs/diagrams/07.%20PHONE%20CALL%20MODULE%20FLOWCHART.png)
-
-**Live Chat System**
-
-![Live Chat System](docs/diagrams/08.%20LIVE%20CHAT%20SYSTEM%20FLOWCHART.png)
-
-**AI Chat Module**
-
-![AI Chat Module](docs/diagrams/09.%20AI%20CHAT%20MODULE%20FLOWCHART.png)
-
----
+[Browse Functional Flowcharts](docs/diagrams/)
 
 ### 3. Database and Data Management Screenshots
 
-The following screenshots demonstrate the database tables and local data management.
+Screenshots demonstrating the database tables and local data management.
 
-<details>
-<summary><strong>View Database Screenshots</strong></summary>
-
-**01. User Table**
-
-![User Table](docs/screenshots/01.%20User%20Table.png)
-
-**02. SMS Table**
-
-![SMS Table](docs/screenshots/02.%20SMS%20table.png)
-
-**03. Call Logs Table**
-
-![Call Logs Table](docs/screenshots/03.%20call%20logs%20table.png)
-
-**04. Activity Logs Table**
-
-![Activity Logs Table](docs/screenshots/04.%20activity%20logs%20table.png)
-
-**05. Chat Message Table**
-
-![Chat Message Table](docs/screenshots/05.%20chatmesage%20table.png)
-
-**06. Live Chat Table**
-
-![Live Chat Table](docs/screenshots/06.%20live%20chat%20tabl.png)
-
-**07. User Session Table**
-
-![User Session Table](docs/screenshots/07.%20user%20session%20table.png)
-
-**08. Database Browser**
-
-![Database Browser](docs/screenshots/08.%20DB.png)
-
-</details>
+[Browse Database Screenshots](docs/screenshots/)
 
 ### 4. Registration and Input Validation
 
-These screenshots demonstrate the registration process and validation mechanisms.
+Screenshots demonstrating the registration process and validation mechanisms.
 
-<details>
-<summary><strong>View Registration and Validation Screenshots</strong></summary>
-
-**09. Input Validation**
-
-![Input Validation](docs/screenshots/09.%20input%20validation.png)
-
-**10. Full Name Validation**
-
-![Full Name Validation](docs/screenshots/10.%20full%20namr%20validation.png)
-
-**11. Number Validation**
-
-![Number Validation](docs/screenshots/11.%20number%20validation.png)
-
-**12. Profile Picture Validation**
-
-![Profile Picture Validation](docs/screenshots/12.%20profile%20picture%20validation.png)
-
-**13. Password Validation**
-
-![Password Validation](docs/screenshots/13.%20password.png)
-
-**14. Password Confirmation**
-
-![Password Confirmation](docs/screenshots/14.%20password%202.png)
-
-**14. Password Matching**
-
-![Password Matching](docs/screenshots/14.%20password%20match.png)
-
-**15. Successful Registration**
-
-![Successful Registration](docs/screenshots/15.%20success%20creat.png)
-
-</details>
+[Browse Registration and Validation Screenshots](docs/screenshots/)
 
 ### 5. Login and SMS Verification
 
-<details>
-<summary><strong>View Login and Verification Screenshots</strong></summary>
+Screenshots demonstrating login functionality and SMS verification workflows.
 
-**16. Login Empty Field Validation**
-
-![Login Empty Validation](docs/screenshots/16.%20login%20empty%20validation.png)
-
-**17. Unregistered Login**
-
-![Unregistered Login](docs/screenshots/17.%20unregistered%20login.png)
-
-**19. Invalid Password**
-
-![Invalid Password](docs/screenshots/19.%20invalid%20password.png)
-
-**20. SMS Verification**
-
-![SMS Verification](docs/screenshots/20.%20verification%20sms.png)
-
-**21. Invalid SMS Code**
-
-![Invalid SMS Code](docs/screenshots/21.%20invalid%20sms%20code.png)
-
-**22. New Verification Code**
-
-![New Verification Code](docs/screenshots/22.%20new%20code.png)
-
-</details>
+[Browse Login and Verification Screenshots](docs/screenshots/)
 
 ### 6. Main Application Interface and Navigation
 
-<details>
-<summary><strong>View Main Interface Screenshots</strong></summary>
+Screenshots showcasing the application's main interface and navigation.
 
-**23. Home Screen**
-
-![Home Screen](docs/screenshots/23.%20Home%20screen.png)
-
-**24. Navigation Bar**
-
-![Navigation Bar](docs/screenshots/24.%20nav%20bar.png)
-
-**38. Drawer Menu Icons**
-
-![Drawer Menu Icons](docs/screenshots/38.%20Drawer%20menu%20icons.png)
-
-</details>
+[Browse Main Interface Screenshots](docs/screenshots/)
 
 ### 7. Phone and Call Management
 
-The following screenshots demonstrate the phone interface, incoming and outgoing calls, and call history.
+Screenshots demonstrating the phone interface, incoming and outgoing calls, and call history.
 
-<details>
-<summary><strong>View Phone and Call Management Screenshots</strong></summary>
-
-**25. Call Interface**
-
-![Call Interface](docs/screenshots/25.%20call%20interface.png)
-
-**26. Incoming Call**
-
-![Incoming Call](docs/screenshots/26.%20Incoming%20Call.png)
-
-**27. Call Answered**
-
-![Call Answered](docs/screenshots/27.%20Call%20Answered.png)
-
-**28. Call Making Interface**
-
-![Call Making Interface](docs/screenshots/28.%20Call_Making_a_Call.png)
-
-**29. Making a Call**
-
-![Making a Call](docs/screenshots/29.%20Making%20a%20call.png)
-
-**30. Call History**
-
-![Call History](docs/screenshots/30.%20call%20history.png)
-
-**31. Received Call History**
-
-![Received Call History](docs/screenshots/31.%20call%20received%20history.png)
-
-**32. Outgoing Call History**
-
-![Outgoing Call History](docs/screenshots/32.%20call%20outgoing%20history.png)
-
-**33. Missed Call History**
-
-![Missed Call History](docs/screenshots/33.%20call%20missed%20history.png)
-
-</details>
+[Browse Phone and Call Management Screenshots](docs/screenshots/)
 
 ### 8. Support Chat and AI Communication
 
-<details>
-<summary><strong>View Chat and AI Screenshots</strong></summary>
+Screenshots showcasing support chat and AI communication interfaces.
 
-**34. Support Chat**
+[Browse Chat and AI Screenshots](docs/screenshots/)
 
-![Support Chat](docs/screenshots/34.%20support%20chat.png)
+### Complete Documentation
 
-**35. Support Chat Interface**
-
-![Support Chat Interface](docs/screenshots/35.%20support%20chat.png)
-
-**36. AI Chat**
-
-![AI Chat](docs/screenshots/36.%20AI%20Chat.png)
-
-**37. AI Chat Interface**
-
-![AI Chat Interface](docs/screenshots/37.%20AI%20Chat%202.png)
-
-</details>
-
----
-
-**Complete Documentation:**
-
-- [Browse all system diagrams](docs/diagrams/)
-- [Browse all application screenshots](docs/screenshots/)
+- [All System Diagrams](docs/diagrams/)
+- [All Application Screenshots](docs/screenshots/)
 
 ---
 
@@ -412,7 +251,7 @@ The following screenshots demonstrate the phone interface, incoming and outgoing
 
 ## Requirements
 
-To open and build the project, you will need:
+Install the following software before opening and building the project:
 
 - Android Studio with Android SDK Platform 35 installed.
 - JDK 17.
@@ -426,12 +265,20 @@ Some features require a physical device with suitable hardware or services, such
 
 ## Getting Started
 
+Follow these instructions to download, open, and run the application.
+
 ### 1. Clone the Repository
 
 Open a terminal and execute:
 
 ```bash
-git clone https://github.com/abheethakumara98-del/Android-Communication-Utility.git
+git clone https://github.com/abheetha-isuru/Android-Communication-Utility.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Android-Communication-Utility
 ```
 
 ### 2. Open the Project
@@ -512,7 +359,9 @@ The project uses SQLite for local data storage, with Room serving as the databas
 
 The repository also includes an SQL database export:
 
-`Database/user_database.sql`
+```text
+Database/user_database.sql
+```
 
 ### Database Information
 
@@ -520,8 +369,8 @@ The repository also includes an SQL database export:
 |---|---|
 | Database Type | SQLite |
 | File Format | SQL Dump |
-| File Name | user_database.sql |
-| Location | Database/ |
+| File Name | `user_database.sql` |
+| Location | `Database/` |
 | Purpose | Database inspection and reference |
 
 The SQL file contains table definitions and sample records relating to:
@@ -535,13 +384,13 @@ The SQL file contains table definitions and sample records relating to:
 
 ### How to Inspect the Database
 
-Using DB Browser for SQLite:
+**Using DB Browser for SQLite:**
 
 1. Install DB Browser for SQLite.
 2. Open the application.
 3. Create a new SQLite database or open an existing database.
 4. Select the **Execute SQL** tab.
-5. Load the `user_database.sql` file.
+5. Load the `Database/user_database.sql` file.
 6. Execute the SQL statements.
 7. Browse the resulting tables using the **Browse Data** tab.
 
@@ -557,7 +406,7 @@ sqlite3 user_database.db < Database/user_database.sql
 
 ## External Services and Credentials
 
-This repository must not contain active API keys, access tokens, email passwords, or other secrets.
+This repository must not contain active API keys, access tokens, email passwords, or other private credentials.
 
 ### AI Chat
 
@@ -565,11 +414,15 @@ The source includes a placeholder for the Zhipu AI credential.
 
 The AI chat feature will not connect until a valid credential is configured.
 
+Do not commit a real API key to the repository.
+
 ### Email
 
 Email sending requires valid mail-service configuration.
 
 Do not place a personal email password or app password directly in the source code.
+
+Use the appropriate credentials and configuration method for the email service.
 
 ### Production Security
 
@@ -577,7 +430,7 @@ Credentials embedded in an Android application can be extracted from the APK.
 
 For a production application, requests requiring private credentials should be handled through a backend service, with secrets stored securely on the server.
 
-Never commit real credentials to GitHub.
+**Never commit real credentials to GitHub.**
 
 If a key was previously exposed, revoke it with its provider even after removing it from the repository.
 
@@ -631,7 +484,7 @@ Android-Communication-Utility/
 │   │   └── Untitled Diagram.drawio
 │   │
 │   └── screenshots/
-│       └── Application and database screenshots (38 files)
+│       └── Application and database screenshots
 │
 ├── gradle/
 ├── .gitattributes
@@ -672,9 +525,40 @@ When testing the application:
 
 ---
 
+## Educational Use and Contributions
+
+This project is publicly shared to support students, beginner Android developers, and software development enthusiasts who want to learn Android application development using Java.
+
+You are welcome to:
+
+- Explore and study the source code.
+- Learn how different Android components and features are implemented.
+- Examine the database design, system architecture, and flowcharts.
+- Use the project as a reference for academic learning and personal development.
+- Modify and adapt the code for educational and personal projects.
+- Experiment with the application and implement additional features.
+- Improve the implementation and suggest new ideas.
+- Share feedback and contribute to the project.
+
+### Learning and Academic Integrity
+
+This repository is intended as a learning resource. Students should understand the code they use, develop their own technical skills, and follow their university or institution's academic integrity requirements.
+
+Students are encouraged to use this project to understand concepts and implementation approaches rather than submitting someone else's work as their own.
+
+If you use or adapt this project, please consider acknowledging the original repository:
+
+[Android Communication Utility – GitHub](https://github.com/abheetha-isuru/Android-Communication-Utility)
+
+Suggestions, improvements, and educational contributions are welcome.
+
+---
+
 ## Author
 
 **Abheetha Isuru**
+
+GitHub: [@abheetha-isuru](https://github.com/abheetha-isuru)
 
 This repository is maintained by the author as part of an academic software development project and learning portfolio.
 
@@ -682,6 +566,16 @@ This repository is maintained by the author as part of an academic software deve
 
 ## License
 
-No license has been added to this repository.
+This project is licensed under the **MIT License**.
 
-Unless a license is added, the code remains under its default copyright terms. Others do not automatically receive permission to reuse, modify, or distribute it.
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and share this software, including for educational, academic, and personal projects, subject to the conditions of the MIT License.
+
+The original copyright notice and license text must be included in copies or substantial portions of the software.
+
+See the [LICENSE](LICENSE) file for the complete license terms.
+
+---
+
+**Thank you for visiting this repository!**
+
+I hope this project helps students and developers learn, experiment, improve their programming skills, and build their own Android applications.
